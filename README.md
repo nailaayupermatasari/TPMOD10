@@ -1,0 +1,4 @@
+1. AJAX adalah singkatan dari Asynchronous JavaScript and XML, yaitu teknik pengembangan web di sisi client yang memungkinkan pertukaran data dengan server di latar belakang secara asinkron tanpa memuat ulang seluruh halaman. Format data yang dipakai dapat berupa teks biasa, JSON, maupun XML. Cara kerjanya dimulai saat pengguna memicu aksi pada halaman, lalu JavaScript mengirim request HTTP secara asinkron ke server, menerima response setelah diproses server, dan memperbarui elemen tertentu pada halaman secara langsung tanpa reload halaman.
+
+
+2. Contoh kasus nyata yang meningkatkan User Experience adalah fitur live search dan autocomplete saat mengetik kata kunci, validasi form serta pengecekan ketersediaan username secara real-time, serta interaksi cepat seperti like, komentar, atau update keranjang belanja tanpa membuat halaman berkedip akibat reload.
